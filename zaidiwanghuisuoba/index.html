@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>帝王会所_高端私人会所_奢华交友与康养空间</title>
+<meta name="description" content="帝王会所是高端私人会所品牌，提供私密交友、康养理疗、商务社交与会员定制服务，践行雅致生活方式与尊崇服务体验。">
+<meta name="keywords" content="帝王会所,高端私人会所,奢华会所,私人会所,康养空间">
+<meta property="og:title" content="帝王会所_高端私人会所_奢华交友与康养空间">
+<meta property="og:description" content="帝王会所是高端私人会所品牌，提供私密交友、康养理疗、商务社交与会员定制服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "帝王会所",
+  "alternateName": "帝王会所高端私人会所",
+  "description": "帝王会所是高端私人会所品牌，提供私密交友、康养理疗、商务社交与会员定制服务。",
+  "url": "https://www.di111ingsuo.example/",
+  "areaServed": "中国",
+  "knowsAbout": ["高端私人会所", "康养空间", "商务社交", "奢华生活方式"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户服务",
+    "telephone": "+86-400-000-0000",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#0f1424;
+  --ink-2:#1c2440;
+  --gold:#c9a227;
+  --gold-2:#e0bd52;
+  --teal:#0f6f6b;
+  --teal-2:#12857f;
+  --bg:#f5f6fa;
+  --bg-2:#eceef5;
+  --text:#1e2334;
+  --muted:#5d6478;
+  --line:#dcdfeb;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(15,20,36,.10);
+  --radius:14px;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px;}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(15,20,36,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(201,162,39,.28);
+  color:#fff;
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:66px;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.04em;font-size:1.12rem;}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--gold),#8b6b12);
+  display:grid;place-items:center;color:#141a2b;font-size:.95rem;font-weight:900;
+}
+.logo strong{color:#fff;}
+.logo em{font-style:normal;color:var(--gold-2);font-size:.72rem;font-weight:600;letter-spacing:.16em;display:block;line-height:1.2;}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.22);align-items:center;justify-content:center;}
+.nav-toggle span{display:block;width:20px;height:2px;background:#fff;position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:#fff;}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+.main-nav ul{display:flex;gap:.25rem;align-items:center;}
+.main-nav a{
+  display:block;padding:.55rem .85rem;border-radius:9px;
+  font-size:.94rem;color:#e6e9f5;transition:background .25s,color .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(201,162,39,.18);color:var(--gold-2);}
+.header-cta{
+  background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#141a2b;
+  padding:.5rem 1.05rem;border-radius:999px;font-weight:700;font-size:.9rem;
+  white-space:nowrap;transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,162,39,.4);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f1424 0%,#16203c 48%,#0f6f6b 130%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(201,162,39,.28),transparent 45%),
+             radial-gradient(circle at 12% 82%,rgba(18,133,127,.35),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.2rem 0 4.6rem;}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.22em;color:var(--gold-2);text-transform:uppercase;margin-bottom:1rem;}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);}
+.hero h1{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.22;letter-spacing:.01em;margin-bottom:1.1rem;font-weight:800;}
+.hero h1 span{color:var(--gold-2);}
+.hero p{font-size:1.04rem;color:#cfd6ea;max-width:34rem;margin-bottom:1.7rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.82rem 1.6rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#141a2b;}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,162,39,.38);}
+.btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:31rem;}
+.hero-stats div{border-top:1px solid rgba(255,255,255,.2);padding-top:.8rem;}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--gold-2);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#b9c2d8;}
+.hero-card{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);
+  border-radius:18px;padding:.9rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-card figcaption{padding:.85rem .4rem .3rem;font-size:.86rem;color:#c9d1e6;}
+
+/* sections */
+section{padding:4.2rem 0;}
+.section-head{max-width:46rem;margin-bottom:2.2rem;}
+.section-tag{display:inline-block;font-size:.76rem;letter-spacing:.2em;color:var(--teal);background:rgba(15,111,107,.1);padding:.3rem .8rem;border-radius:999px;font-weight:700;margin-bottom:.9rem;}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.05rem);line-height:1.32;color:var(--ink);font-weight:800;margin-bottom:.7rem;}
+.section-head p{color:var(--muted);font-size:1rem;}
+.alt{background:var(--bg-2);}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+.about-grid figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.about-grid h3{font-size:1.2rem;color:var(--ink);margin:1.1rem 0 .55rem;font-weight:750;}
+.about-grid p{color:var(--muted);margin-bottom:.9rem;}
+.about-list li{display:flex;gap:.7rem;padding:.45rem 0;color:var(--text);font-size:.96rem;}
+.about-list li::before{content:"◆";color:var(--gold);font-size:.7rem;line-height:1.9;}
+
+/* filter / cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.8rem;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .5rem .45rem 1rem;box-shadow:0 4px 14px rgba(15,20,36,.05);flex:0 1 320px;width:100%;}
+.search-box input{border:0;outline:0;flex:1;font-size:.94rem;background:transparent;color:var(--text);min-width:0;}
+.search-box button{background:var(--ink);color:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.85rem;font-weight:600;}
+.search-box button:hover{background:var(--teal);}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.86rem;color:var(--muted);transition:all .2s;}
+.tag:hover{border-color:var(--teal);color:var(--teal);}
+.tag.active{background:var(--ink);border-color:var(--ink);color:#fff;}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem;}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.card figure{position:relative;overflow:hidden;}
+.card figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover figure img{transform:scale(1.06);}
+.card-badge{position:absolute;top:.8rem;left:.8rem;background:rgba(15,20,36,.82);color:var(--gold-2);font-size:.74rem;padding:.24rem .7rem;border-radius:999px;letter-spacing:.06em;}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.card-body h3{font-size:1.06rem;color:var(--ink);font-weight:750;line-height:1.4;}
+.card-body p{font-size:.9rem;color:var(--muted);}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--muted);}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .7rem;border-radius:999px;background:var(--bg-2);color:var(--muted);font-size:.82rem;transition:all .2s;}
+.like-btn:hover{background:rgba(201,162,39,.18);color:#8a6d10;}
+.like-btn.liked{background:rgba(201,162,39,.24);color:#8a6d10;font-weight:700;}
+.fav-btn{margin-left:auto;padding:.3rem .7rem;border-radius:999px;background:var(--bg-2);color:var(--muted);font-size:.82rem;transition:all .2s;}
+.fav-btn:hover{background:rgba(15,111,107,.15);color:var(--teal);}
+.fav-btn.saved{background:rgba(15,111,107,.18);color:var(--teal);font-weight:700;}
+.empty-tip{display:none;padding:2.4rem 1rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* services */
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.service{
+  background:#fff;border-radius:var(--radius);padding:1.7rem 1.5rem;border:1px solid var(--line);
+  position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s;
+}
+.service::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--gold),var(--teal));transform:scaleX(0);transform-origin:left;transition:transform .35s;}
+.service:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.service:hover::before{transform:scaleX(1);}
+.service .ico{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,rgba(201,162,39,.22),rgba(15,111,107,.2));display:grid;place-items:center;font-size:1.25rem;margin-bottom:1rem;}
+.service h3{font-size:1.1rem;color:var(--ink);margin-bottom:.55rem;font-weight:750;}
+.service p{font-size:.92rem;color:var(--muted);}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:grid;gap:1.7rem;}
+.timeline li{position:relative;}
+.timeline li::before{content:"";position:absolute;left:-2.18rem;top:.42rem;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,162,39,.2);}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--teal);letter-spacing:.05em;}
+.timeline h3{font-size:1.02rem;color:var(--ink);margin:.3rem 0 .35rem;font-weight:750;}
+.timeline p{font-size:.92rem;color:var(--muted);}
+
+/* faq */
+.faq-list{display:grid;gap:.85rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;text-align:left;padding:1.05rem 1.25rem;font-weight:700;color:var(--ink);font-size:1rem;}
+.faq-q:hover{background:var(--bg-2);}
+.faq-q .arrow{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--bg-2);display:grid;place-items:center;color:var(--teal);font-size:.75rem;transition:transform .3s;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);background:rgba(15,111,107,.15);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding:0 1.25rem 1.15rem;color:var(--muted);font-size:.93rem;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--ink) 0%,#1b2545 55%,var(--teal) 140%);
+  color:#fff;border-radius:20px;padding:2.8rem 2.2rem;display:grid;grid-template-columns:1.4fr .9fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(15,20,36,.28);
+}
+.cta-band h2{font-size:clamp(1.5rem,2.6vw,1.95rem);margin-bottom:.7rem;font-weight:800;}
+.cta-band p{color:#c9d1e6;font-size:.98rem;}
+.cta-form{display:flex;flex-direction:column;gap:.7rem;}
+.cta-form input{width:100%;padding:.78rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:.94rem;}
+.cta-form input::placeholder{color:#9faac6;}
+.cta-form button{border-radius:10px;padding:.82rem 1rem;font-weight:700;background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#141a2b;transition:transform .2s,box-shadow .2s;}
+.cta-form button:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(201,162,39,.36);}
+.form-note{font-size:.8rem;color:#a9b3cc;}
+
+/* stats band */
+.stats-band{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.2rem;text-align:center;transition:transform .25s,box-shadow .25s;}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.stat b{display:block;font-size:1.85rem;color:var(--teal);line-height:1.2;font-weight:800;}
+.stat span{font-size:.88rem;color:var(--muted);}
+
+/* footer */
+.site-footer{background:var(--ink);color:#c5cde0;padding:3.2rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:.9rem;font-weight:750;}
+.footer-grid p{font-size:.9rem;color:#a7b1c9;margin-bottom:.6rem;}
+.footer-grid li{margin-bottom:.5rem;font-size:.9rem;}
+.footer-grid a{color:#a7b1c9;transition:color .2s;}
+.footer-grid a:hover{color:var(--gold-2);}
+.footer-bottom{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8d97b0;}
+.footer-tools{display:flex;gap:.6rem;flex-wrap:wrap;}
+.footer-tools button{padding:.4rem .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.2);color:#c5cde0;font-size:.82rem;transition:all .2s;}
+.footer-tools button:hover{background:rgba(201,162,39,.2);border-color:var(--gold);color:var(--gold-2);}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.72rem 1.4rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(15,20,36,.35);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,20,36,.62);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.9rem 1.7rem;
+  box-shadow:0 30px 70px rgba(15,20,36,.4);position:relative;
+}
+.modal h3{font-size:1.2rem;color:var(--ink);margin-bottom:.6rem;font-weight:750;}
+.modal p{font-size:.93rem;color:var(--muted);margin-bottom:1.1rem;}
+.modal-close{position:absolute;top:.7rem;right:.9rem;font-size:1.2rem;color:var(--muted);width:34px;height:34px;border-radius:50%;transition:background .2s;}
+.modal-close:hover{background:var(--bg-2);}
+.modal input{width:100%;padding:.75rem .9rem;border-radius:10px;border:1px solid var(--line);font-size:.94rem;margin-bottom:.9rem;color:var(--text);}
+.modal button.submit{width:100%;padding:.82rem;border-radius:10px;background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#141a2b;font-weight:700;}
+.modal button.submit:hover{box-shadow:0 10px 24px rgba(201,162,39,.34);}
+
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:var(--gold-2);font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(15,20,36,.3);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:110;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-4px);}
+
+/* responsive */
+@media (min-width:1024px){
+  .hero-inner{padding:5rem 0 5.2rem;}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.4rem 0 3.8rem;}
+  .about-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .service-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;padding:2.2rem 1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem;}
+  .stats-band{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:66px;background:rgba(15,20,36,.98);
+    border-bottom:1px solid rgba(201,162,39,.28);
+    display:none;padding:.8rem 1.25rem 1.2rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem;}
+  .main-nav a{padding:.78rem .6rem;border-radius:8px;}
+  .header-cta{display:none;}
+  section{padding:3rem 0;}
+  .service-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem;}
+  .hero-stats b{font-size:1.2rem;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .footer-bottom{flex-direction:column;align-items:flex-start;}
+  .hero-actions .btn{flex:1 1 auto;}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr;}
+  .stats-band{grid-template-columns:1fr;}
+  .logo em{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="帝王会所首页">
+      <span class="logo-mark" aria-hidden="true">帝</span>
+      <span><strong>帝王会所</strong><em>DIVINE CLUB</em></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#spaces">私享空间</a></li>
+        <li><a href="#services">康养服务</a></li>
+        <li><a href="#journey">尊崇旅程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">会员申请</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#join">预约体验</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">高端私人会所 · 雅致生活</span>
+        <h1 id="heroTitle">在<span>帝王会所</span>，把时间还给真正重要的自己</h1>
+        <p>帝王会所是一处融合私密社交、康养理疗与东方审美的会员制空间。从安静的一盏茶，到一场从容的商务会谈，我们以克制的服务与严谨的细节，陪伴会员经营身体、关系与心境的长期品质。</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#spaces">浏览私享空间</a>
+          <a class="btn btn-ghost" href="#services">了解康养服务</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><span>年运营积淀</span></div>
+          <div><b>8600+</b><span>在册会员</span></div>
+          <div><b>98%</b><span>年度续约率</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=70" alt="帝王会所私人会客厅内温暖的灯光与舒适座椅" loading="eager" width="900" height="675">
+        <figcaption>会员专属会客厅：低照度、静音分区，适合深谈与独处。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">品牌理念</span>
+        <h2 id="aboutTitle">帝王会所：以私密为底色，以服务为骨相</h2>
+        <p>我们相信，高端私人会所的价值不在于堆砌材质，而在于让每一次到访都恰到好处。帝王会所的会员制度、空间动线与服务流程，都围绕「不打扰、不将就」两个原则反复打磨。</p>
+      </div>
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=70" alt="帝王会所整体空间设计，展示木质与石材结合的静雅室内" loading="lazy" width="900" height="720">
+        </figure>
+        <div>
+          <h3>为一群人，造一座安静的会所</h3>
+          <p>帝王会所从空间尺度开始做减法。我们放弃喧闹的大厅与密集的座位，把面积让给独立包间、静水长廊与自然光井，让空气、光线与声音都处在舒适的阈值内。</p>
+          <h3>让服务成为隐形的秩序</h3>
+          <p>会员不必反复交代偏好。帝王会所的服务记录会记住您的饮温、坐姿习惯、忌口与常约时段，接待人员在您抵达前已完成准备，服务过程安静、准确、有分寸。</p>
+          <ul class="about-list">
+            <li>预约制接待，单场同一时段控制总人数，保持空间从容</li>
+            <li>三级静音管理，公共区域与包间之间形成声学缓冲</li>
+            <li>会员权益以季度为单位滚动更新，优先安排主题活动席位</li>
+            <li>所有服务人员经统一礼仪与隐私保密培训后上岗</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPACES -->
+  <section id="spaces" class="alt" aria-labelledby="spacesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">私享空间</span>
+        <h2 id="spacesTitle">帝王会所的六类空间，对应六种不同的心境</h2>
+        <p>从独处到相聚，从静态到动态，帝王会所的空间按功能分区，会员可依当日需求预约，支持搜索与分类筛选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="spaceSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索空间</label>
+          <input type="search" id="spaceSearch" placeholder="搜索空间，如：茶室、理疗、会谈…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" role="group" aria-label="空间分类筛选">
+          <button class="tag active" data-filter="all">全部</button>
+          <button class="tag" data-filter="洽谈">商务洽谈</button>
+          <button class="tag" data-filter="康养">康养理疗</button>
+          <button class="tag" data-filter="雅集">文化雅集</button>
+        </div>
+      </div>
+
+      <div class="cards" id="spaceCards">
+        <article class="card" data-cat="商务洽谈" data-keywords="会谈 商务 包间 私密">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="帝王会所商务洽谈包间，长桌与深色墙面" loading="lazy" width="800" height="500">
+            <span class="card-badge">商务洽谈</span>
+          </figure>
+          <div class="card-body">
+            <h3>玄堂 · 商务洽谈包间</h3>
+            <p>独立隔音包间配隐藏式会议设备，适合小范围股权沟通与合作方案定稿，服务人员仅在呼叫时进入。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like>♡ 点赞 <b>128</b></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="康养" data-keywords="理疗 康养 按摩 舒缓">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=70" alt="帝王会所康养理疗室，安静的光线与按摩床" loading="lazy" width="800" height="500">
+            <span class="card-badge">康养理疗</span>
+          </figure>
+          <div class="card-body">
+            <h3>澄心 · 康养理疗室</h3>
+            <p>以热石、草本与手法调理为主，配合呼吸引导，缓解长期久坐带来的肩颈紧张与睡眠质量下滑。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like>♡ 点赞 <b>214</b></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="雅集" data-keywords="茶室 雅集 品茶 文化">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="帝王会所茶室内摆放的茶具与木质长案" loading="lazy" width="800" height="500">
+            <span class="card-badge">文化雅集</span>
+          </figure>
+          <div class="card-body">
+            <h3>松风 · 茶室雅集</h3>
+            <p>每周两场小型茶会，围绕器物、香事与书画展开，限席八人，会员可携一位同道朋友同行。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like>♡ 点赞 <b>167</b></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="康养" data-keywords="泳池 水疗 运动 恢复">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=70" alt="帝王会所恒温泳池与水疗区，水面平静" loading="lazy" width="800" height="500">
+            <span class="card-badge">康养理疗</span>
+          </figure>
+          <div class="card-body">
+            <h3>素问 · 恒温水疗池</h3>
+            <p>恒温设计配合低速水流，适合非高峰时段的恢复性训练，池边设有休息榻与轻饮吧台。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like>♡ 点赞 <b>96</b></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="商务洽谈" data-keywords="宴会 私宴 聚餐 定制">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="帝王会所私宴包厢，长桌布置与柔和吊灯" loading="lazy" width="800" height="500">
+            <span class="card-badge">商务洽谈</span>
+          </figure>
+          <div class="card-body">
+            <h3>玉醴 · 定制私宴厅</h3>
+            <p>由驻店主厨依季节菜单定制，可容纳十至十四位，设有独立传菜通道与主客位动线，保证席间秩序。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like>♡ 点赞 <b>143</b></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="雅集" data-keywords="书廊 阅读 静思 独处">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="帝王会所阅读书廊，高层书架与阅读座位" loading="lazy" width="800" height="500">
+            <span class="card-badge">文化雅集</span>
+          </figure>
+          <div class="card-body">
+            <h3>观墨 · 静读书廊</h3>
+            <p>选书以艺术、建筑与历史为主，全年不设背景音乐，允许会员在此停留整段时间，仅提供静水与热茶。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like>♡ 点赞 <b>119</b></button>
+              <button class="fav-btn" type="button" data-fav>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的空间，试试更换关键词或选择其他分类。</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">服务体系</span>
+        <h2 id="servicesTitle">帝王会所的康养与社交服务，按长期关系设计</h2>
+        <p>我们不做一次性的体验生意。帝王会所的服务以季度与年度为节奏推进，帮助会员形成稳定的身体管理与社交圈层。</p>
+      </div>
+      <div class="service-grid">
+        <article class="service">
+          <div class="ico" aria-hidden="true">🌿</div>
+          <h3>康养调理计划</h3>
+          <p>由驻店康养顾问建立个人档案，结合肩颈、睡眠与体能评估结果，安排阶段性理疗、拉伸与呼吸训练，每四周复盘一次进度。</p>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">🏛</div>
+          <h3>会员社交沙龙</h3>
+          <p>每月设置一场主题沙龙，围绕投资观察、艺术收藏与城市更新等议题，控制规模以保留深谈空间，鼓励真实交流而非名片交换。</p>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">🍵</div>
+          <h3>私宴与礼仪定制</h3>
+          <p>帝王会所可依宴请对象、季节与口味偏好定制菜单与座位安排，配套侍茶与侍酒服务，确保同行者在席间感到被尊重。</p>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">🕯</div>
+          <h3>静心与情绪疏导</h3>
+          <p>针对长期高压人群，提供香道、静坐引导与一对一疏导时段，空间隔音、光线柔和，让人能够在短时间内恢复注意力。</p>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">📚</div>
+          <h3>会员专属课程</h3>
+          <p>书法、器物鉴赏与古典音乐赏听等小班课程定期开放，讲师多为业内一线从业者，报名以会员优先，名额有限。</p>
+        </article>
+        <article class="service">
+          <div class="ico" aria-hidden="true">🛡</div>
+          <h3>隐私与保密管理</h3>
+          <p>帝王会所执行严格的影像与信息管理规范，包间不设摄像设备，会员信息分层授权，接待人员签署保密承诺后方可接触档案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="alt" aria-labelledby="statsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">运营数据</span>
+        <h2 id="statsTitle">用长期运营数据，说明帝王会所的稳定性</h2>
+      </div>
+      <div class="stats-band">
+        <div class="stat"><b>12</b><span>年持续运营，无重大投诉记录</span></div>
+        <div class="stat"><b>8600+</b><span>累计在册会员，覆盖多行业</span></div>
+        <div class="stat"><b>36</b><span>间独立包间与功能空间</span></div>
+        <div class="stat"><b>98%</b><span>近三年会员年度续约率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">尊崇旅程</span>
+        <h2 id="journeyTitle">一位会员在帝王会所的年度节奏</h2>
+        <p>会员旅程不追求繁复的仪式，而强调节奏与陪伴。从入会到深度参与，大致会经历四个阶段。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-03">3月 · 入会初访</time>
+          <h3>建立偏好档案与空间认知</h3>
+          <p>初次到访由专属顾问陪同参观帝王会所各分区，记录饮温、坐姿与时段偏好，并说明预约规则与隐私条款，随后安排一次基础康养评估。</p>
+        </li>
+        <li>
+          <time datetime="2026-06">6月 · 深度体验</time>
+          <h3>形成稳定的到访习惯</h3>
+          <p>会员开始固定使用理疗与茶室时段，参与沙龙活动并结识同频成员。帝王会所会依到访数据微调包间安排，减少等待与动线交叉。</p>
+        </li>
+        <li>
+          <time datetime="2026-09">9月 · 圈层协作</time>
+          <h3>在商务会谈与私宴中建立信任</h3>
+          <p>多数会员会在这一阶段使用帝王会所的商务洽谈包间与私宴厅，空间的中立与私密让沟通更聚焦，也让合作更从容。</p>
+        </li>
+        <li>
+          <time datetime="2026-12">12月 · 年度回望</time>
+          <h3>康养复盘与新年方案</h3>
+          <p>年底由康养顾问出具年度状态回顾，结合睡眠与体态变化提出下一年度计划，并开放次年主题活动的优先报名通道。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">常见问答</span>
+        <h2 id="faqTitle">关于帝王会所的常见疑问</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">帝王会所是否需要提前预约？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>是的。帝王会所实行预约制接待，以保障同一时段的空间密度与私密性。会员可通过会员通道预约包间与理疗时段，建议至少提前一日安排，周末与主题沙龙日建议提前三日。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员可以携带朋友一同到访吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。帝王会所允许会员携同行者入场，需在预约时登记人数与姓名，便于安排包间与服务人员。涉及沙龙与雅集席位时，通常每位会员可带一位朋友，具体以当次活动说明为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">康养理疗与常规按摩有何不同？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>帝王会所的康养服务以阶段管理为思路，先做评估再安排疗程，包含肩颈放松、呼吸引导与睡眠建议，强调长期改善而非单次放松。所有手法与用料均以温和、可持续为前提。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何保障会员的个人隐私？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>帝王会所不设会员影像登记，包间区域无摄像设备。会员档案分层授权，仅专属顾问与服务主管可查看必要信息；接待人员统一签署保密承诺，未经本人同意不向第三方透露到访记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会费包含哪些内容？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>会费覆盖基础空间使用、日常茶饮与部分雅集席位。康养疗程、定制私宴与专项课程按次或按周期计费，入会时顾问会提供清晰的费用说明，不设隐形消费项目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow">会员申请</span>
+          <h2 id="joinTitle">预约一次帝王会所的静默到访</h2>
+          <p>留下您的联系方式，专属顾问将在一个工作日内与您确认参观时段，并准备一份适合您的空间与服务建议。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="joinPhone" style="position:absolute;left:-9999px;">手机号码</label>
+          <input type="tel" id="joinPhone" name="phone" placeholder="请输入手机号码" inputmode="tel" autocomplete="tel">
+          <button type="submit">提交预约</button>
+          <p class="form-note">我们仅将您的信息用于预约联络，不会用于其他用途。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>帝王会所</h3>
+        <p>帝王会所是面向长期品质生活的会员制私人会所，提供私密社交、康养理疗、文化雅集与商务会谈空间，以克制的服务陪伴会员经营身体与关系。</p>
+        <p>安静、有序、不打扰，是帝王会所对所有会员的承诺。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#spaces">私享空间</a></li>
+          <li><a href="#services">康养服务</a></li>
+          <li><a href="#journey">尊崇旅程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>会员支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">预约体验</a></li>
+          <li><a href="#spaces">空间搜索</a></li>
+          <li><a href="#services">服务说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>预约热线：400-000-0000</p>
+        <p>服务时间：每日 10:00 — 22:00</p>
+        <p>地址：城市中心商务区，帝王会所会员接待处</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 帝王会所 · 高端私人会所品牌，保留所有权利。</span>
+      <div class="footer-tools">
+        <button type="button" id="copyLink">复制页面链接</button>
+        <button type="button" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="shareTitle">分享帝王会所</h3>
+    <p>复制下方链接，邀请朋友一同了解帝王会所的私享空间与康养服务。</p>
+    <label for="shareLink" style="position:absolute;left:-9999px;">分享链接</label>
+    <input type="text" id="shareLink" readonly value="">
+    <button class="submit" type="button" id="shareCopy">复制并关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 空间筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#spaceCards .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var searchInput = document.getElementById('spaceSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchKeyword = !q || kw.toLowerCase().indexOf(q) > -1;
+      if(matchCat && matchKeyword){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('active'); });
+      tag.classList.add('active');
+      currentFilter = tag.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已完成筛选');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏状态 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        likeBtn.firstChild.nodeValue = '♡ 点赞 ';
+      } else {
+        likeBtn.classList.add('liked');
+        numEl.textContent = n + 1;
+        likeBtn.firstChild.nodeValue = '♥ 已赞 ';
+        showToast('感谢您的认可');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      if(favBtn.classList.contains('saved')){
+        favBtn.classList.remove('saved');
+        favBtn.textContent = '☆ 收藏';
+      } else {
+        favBtn.classList.add('saved');
+        favBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+  window.addEventListener('resize', function(){
+    var open = document.querySelector('#faqList .faq-item.open');
+    if(open){
+      var p = open.querySelector('.faq-a');
+      p.style.maxHeight = p.scrollHeight + 'px';
+    }
+  });
+
+  /* 预约表单 */
+  var joinForm = document.getElementById('joinForm');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var phone = document.getElementById('joinPhone').value.trim();
+    if(!/^1[3-9]\d{9}$/.test(phone)){
+      showToast('请填写正确的 11 位手机号码');
+      return;
+    }
+    showToast('预约已提交，顾问将尽快与您联系');
+    joinForm.reset();
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(okMsg); }, function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(err) {}
+    document.body.removeChild(ta);
+    showToast(okMsg);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(window.location.href, '页面链接已复制');
+  });
+
+  /* 分享弹窗 */
+  var shareModal = document.getElementById('shareModal');
+  var shareLink = document.getElementById('shareLink');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    shareLink.value = window.location.href;
+    shareModal.classList.add('show');
+    setTimeout(function(){ shareLink.focus(); shareLink.select(); }, 60);
+  });
+  document.getElementById('shareCopy').addEventListener('click', function(){
+    copyText(shareLink.value, '分享链接已复制');
+    shareModal.classList.remove('show');
+  });
+  shareModal.addEventListener('click', function(e){
+    if(e.target === shareModal || e.target.closest('[data-close]')){
+      shareModal.classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && shareModal.classList.contains('show')){
+      shareModal.classList.remove('show');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 卡片入场淡显 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.opacity = '1';
+          en.target.style.transform = 'translateY(0)';
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    cards.forEach(function(c, i){
+      c.style.opacity = '0';
+      c.style.transform = 'translateY(18px)';
+      c.style.transition = 'opacity .5s ease ' + (i * 0.05) + 's, transform .5s ease ' + (i * 0.05) + 's';
+      io.observe(c);
+    });
+  }
+})();
+</script>
+</body>
+</html>
